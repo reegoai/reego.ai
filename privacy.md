@@ -9,7 +9,7 @@ permalink: /privacy/
 ---
 <!-- Shiftera's policy text comes from shiftera.io (shiftera-io/content/pages/en/privacy.yaml); keep the two in step. -->
 
-Reego Software ("we", "us"), a company registered in Estonia, makes and sells **Shiftera**, shift and rota scheduling software ([www.shiftera.io](https://www.shiftera.io), the web app at [app.shiftera.io](https://app.shiftera.io), and the Android and iOS apps). See [Products](/products/). This policy covers this website and Shiftera. Shiftera's part is the same as the [Privacy Policy on shiftera.io](https://www.shiftera.io/privacy/). Questions: [support@shiftera.io](mailto:support@shiftera.io) or [contact@reego.ai](mailto:contact@reego.ai).
+Reego Software ("we", "us"), a company registered in Estonia, makes and sells **Shiftera**, shift and rota scheduling software ([www.shiftera.io](https://www.shiftera.io), the web app at [app.shiftera.io](https://app.shiftera.io), and the Android and iOS apps). See [Products](/products/). This policy covers this website and Shiftera. Shiftera's part is the same as the [Privacy Policy on shiftera.io](https://www.shiftera.io/privacy/). Questions: [support@shiftera.io](mailto:support@shiftera.io) or [dev@reego.ai](mailto:dev@reego.ai).
 
 ## This website (reego.ai)
 
