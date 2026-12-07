@@ -25,7 +25,10 @@
   onScroll();
 
   var navToggle = document.querySelector("[data-nav-toggle]");
+  var navPanel = document.getElementById("site-nav");
+  var hoverOpened = false, hoverTimer;
   function setNav(open) {
+    if (!open) hoverOpened = false;
     document.body.classList.toggle("nav-open", open);
     if (navToggle) {
       navToggle.setAttribute("aria-expanded", String(open));
@@ -33,9 +36,32 @@
     }
   }
   if (navToggle) {
-    navToggle.addEventListener("click", function () { setNav(!document.body.classList.contains("nav-open")); });
+    navToggle.addEventListener("click", function () {
+      // a click on a menu that hover just opened keeps it open instead of closing it
+      if (hoverOpened) { hoverOpened = false; return; }
+      setNav(!document.body.classList.contains("nav-open"));
+    });
     document.querySelectorAll("#site-nav a").forEach(function (a) { a.addEventListener("click", function () { setNav(false); }); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") setNav(false); });
+
+    /* Mouse users: hovering the menu button opens the menu (same 900px breakpoint as the CSS).
+       It stays open while the pointer is on the button or the menu, and closes shortly after it leaves both. */
+    var hoverNav = window.matchMedia("(hover: hover) and (pointer: fine) and (max-width: 900px)");
+    var keepOpen = function () { clearTimeout(hoverTimer); };
+    var closeSoon = function () {
+      clearTimeout(hoverTimer);
+      if (hoverOpened) hoverTimer = setTimeout(function () { setNav(false); }, 250);
+    };
+    navToggle.addEventListener("mouseenter", function () {
+      if (!hoverNav.matches) return;
+      keepOpen();
+      if (!document.body.classList.contains("nav-open")) { setNav(true); hoverOpened = true; }
+    });
+    navToggle.addEventListener("mouseleave", closeSoon);
+    if (navPanel) {
+      navPanel.addEventListener("mouseenter", keepOpen);
+      navPanel.addEventListener("mouseleave", closeSoon);
+    }
   }
 
   /* ---------- Scroll reveal ---------- */
