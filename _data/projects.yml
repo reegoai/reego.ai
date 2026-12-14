@@ -111,6 +111,74 @@
   links:
     - { label: curato.work, url: "https://curato.work" }
 
+- name: Ferheng
+  logo: /assets/img/work/logos/ferheng.svg
+  image: /assets/img/work/shots/ferheng.jpg
+  kind: product
+  category: app
+  tagline: Free Kurmanji Kurdish ↔ English dictionary
+  description: >-
+    More than 250,000 Kurmanji words with meanings, examples and grammar,
+    built on Chyet's Kurdish-English Dictionary. Accents are optional when you
+    search. On the web, Android and iOS.
+  tags: [Language, Web, Mobile]
+  links:
+    - { label: ferheng.io, url: "https://ferheng.io" }
+
+- name: Ferheng AI
+  logo: /assets/img/work/logos/ferheng.svg
+  kind: product
+  category: app
+  tagline: A Kurmanji Kurdish translator that learns from its readers
+  description: >-
+    Translates between Kurmanji Kurdish, English and Turkish with Claude.
+    Native speakers correct and review the results, and every verified
+    sentence goes into a translation memory that improves the next
+    translation. Also checks grammar.
+  tags: [AI, Language, LLM]
+  links:
+    - { label: ai.ferheng.io, url: "https://ai.ferheng.io" }
+
+- name: generatereal
+  logo: /assets/img/work/logos/generatereal.png
+  image: /assets/img/work/shots/generatereal.jpg
+  kind: product
+  category: app
+  tagline: AI pictures and talking videos from your own photos
+  description: >-
+    Make real-looking pictures and short talking videos from your words and
+    your own photos, with Google Gemini. Everyone keeps their face, and you
+    see the price before anything is made.
+  tags: [AI, Image generation, Web]
+  links:
+    - { label: generatereal.com, url: "https://generatereal.com" }
+
+- name: Sanat Galerileri
+  logo: /assets/img/work/logos/sanatgalerileri.svg
+  image: /assets/img/work/shots/sanatgalerileri.png
+  kind: product
+  category: app
+  tagline: Art galleries in all 81 provinces of Türkiye
+  description: >-
+    A directory of art galleries, museums and art spaces across Türkiye, in
+    Turkish and English. Find venues near you or by city, on a map, with
+    opening hours, directions and current exhibitions.
+  tags: [Maps, Web, Art]
+  links:
+    - { label: sanatgalerileri.com, url: "https://www.sanatgalerileri.com" }
+
+- name: Pathly
+  kind: product
+  category: app
+  tagline: Learning paths written for what you want to understand
+  description: >-
+    Name something you want to learn, from a small idea to a goal for the
+    year, and Pathly writes lessons and questions for it. Each lesson is a
+    tower on your map, and what you miss comes back as a new question.
+  tags: [AI, Learning, Mobile]
+  links:
+    - { label: pathly-learn.vercel.app, url: "https://pathly-learn.vercel.app" }
+
 - name: ToolCalling.ai
   logo: /assets/img/work/logos/toolcalling.svg
   image: /assets/img/work/shots/toolcalling.svg
@@ -134,6 +202,7 @@
   featured: true
   registry: npm
   install: npx fastdata
+  metric: "Up to ~1,500 npm installs a week"
   tagline: Ask your database questions in plain language
   description: >-
     Data self-service for everyone. A Claude agent reads your knowledge base,
@@ -145,6 +214,17 @@
     - { label: Docs,   url: "https://fastdata-docs.vercel.app/" }
     - { label: npm,    url: "https://www.npmjs.com/package/fastdata" }
     - { label: GitHub, url: "https://github.com/yilmazhasan/fastdata" }
+
+- name: fastdata-bench
+  kind: open-source
+  tagline: A reproducible text-to-SQL benchmark
+  description: >-
+    60 questions over three real PostgreSQL databases (aviation, retail and
+    healthcare), scored by comparing results cell by cell rather than SQL.
+    Built with one command; ships with an adapter for FastData.
+  tags: [Data, Text-to-SQL, Benchmark]
+  links:
+    - { label: GitHub, url: "https://github.com/yilmazhasan/fastdata-bench" }
 
 - name: DevGuard Scanner
   logo: /assets/img/work/logos/devguard.svg
@@ -178,6 +258,48 @@
   tags: [Tool calling, LLM, Fine-tuning]
   links:
     - { label: toolaugmented.ai, url: "https://toolaugmented.ai" }
+
+- name: makereal
+  kind: product
+  category: dev-tool
+  tagline: AI pictures from words and your own photos, from the terminal
+  description: >-
+    A command-line tool and Node.js library for Google Gemini's image models.
+    Put yourself on a beach, in a painting or in a new outfit and keep your
+    face. It powers the photo studio in generatereal.
+  tags: [AI, Image generation, CLI]
+  links:
+    - { label: generatereal.com, url: "https://generatereal.com" }
+
+- name: MakeReel
+  kind: product
+  category: dev-tool
+  tagline: Turn pictures into short talking videos
+  description: >-
+    Pick a photo or drawing and type what the person should say. Gemini makes
+    them move, talk and lip-sync, and MakeReel joins the scenes into one video
+    with subtitles, titles, transitions and music. Menus, CLI or library.
+  tags: [AI, Video, CLI]
+  links:
+    - { label: generatereal.com, url: "https://generatereal.com" }
+
+- name: mixradix
+  logo: /assets/img/work/logos/mixradix.svg
+  kind: open-source
+  category: dev-tool
+  registry: npm
+  install: npm install mixradix
+  tagline: Math where every digit has its own radix
+  description: >-
+    Mixed-radix arithmetic for durations, clocks, old money and plain number
+    bases, with the same API and command-line tool in JavaScript, Python and
+    Rust. Try it in the browser playground.
+  tags: [Library, Node.js, Python, Rust]
+  links:
+    - { label: Playground, url: "https://mixradix.vercel.app" }
+    - { label: npm,        url: "https://www.npmjs.com/package/mixradix" }
+    - { label: PyPI,       url: "https://pypi.org/project/mixradix/" }
+    - { label: crates.io,  url: "https://crates.io/crates/mixradix" }
 
 - name: AI Slack agents
   logo: /assets/img/work/logos/slack-agents.svg
@@ -215,20 +337,63 @@
     spend on third-party BI tooling.
   tags: [Data, Analytics, Web]
 
+- name: Mehrnoush Roudaki
+  logo: /assets/img/work/logos/roudaki.svg
+  kind: client
+  client: Mehrnoush Roudaki
+  tagline: Executive coaching site with online booking
+  description: >-
+    A coaching site in eight languages, right-to-left Persian included, with
+    one-hour online sessions paid by Stripe or bank transfer, automatic
+    meeting links and calendar invites, reminders, a blog and a full admin.
+  tags: [Web, Payments, i18n]
+  links:
+    - { label: roudaki.net, url: "https://roudaki.net" }
+
+- name: Love Money Success
+  logo: /assets/img/work/logos/lovemoneysuccess.svg
+  kind: client
+  client: Love Money Success
+  tagline: Executive program site with paid registration
+  description: >-
+    The website of a one-week online executive program: seminar series with
+    paid registration, updates by email and an admin back office.
+  tags: [Web, Payments]
+  links:
+    - { label: lovemoneysuccess.com, url: "https://lovemoneysuccess.com" }
+
+- name: cosmosurrealisme
+  logo: /assets/img/work/logos/cosmosurrealisme.svg
+  image: /assets/img/work/shots/cosmosurrealisme.png
+  kind: client
+  tagline: A surrealism for the whole sky
+  description: >-
+    The website of the cosmosurrealisme art movement: a manifesto and a
+    gathering of works, with a dashboard to manage collections and artworks.
+  tags: [Art, Web]
+  links:
+    - { label: cosmosurrealisme.com, url: "https://cosmosurrealisme.com" }
+
 - name: prollm
   logo: /assets/img/work/logos/prollm.svg
   image: /assets/img/work/shots/prollm.svg
   kind: open-source
   featured: true
   registry: npm
-  install: npm i -g prollm
-  tagline: Prompt any OpenAI-compatible model from your terminal
+  category: dev-tool
+  install: npm install -g prollm
+  tagline: Ask AI without leaving your terminal
   description: >-
-    A tiny CLI to prompt OpenAI-compatible models (OpenAI, Mistral, Claude and
-    more) from the terminal, with named profiles for keys, models and endpoints.
+    Sends a prompt to OpenAI, Claude or any compatible model and prints the
+    answer, with your own API key. Pipe files in and answers out, keep a
+    profile per model, and chat. For Node.js, Python and Rust, plus a Firefox
+    add-on.
   tags: [LLM, CLI, Node.js]
   links:
-    - { label: npm, url: "https://www.npmjs.com/package/prollm" }
+    - { label: prollm.vercel.app, url: "https://prollm.vercel.app" }
+    - { label: npm,     url: "https://www.npmjs.com/package/prollm" }
+    - { label: PyPI,    url: "https://pypi.org/project/prollm/" }
+    - { label: GitHub,  url: "https://github.com/yilmazhasan/prollm" }
 
 - name: prompt_llm
   logo: /assets/img/work/logos/prompt-llm.svg
@@ -275,6 +440,7 @@
   kind: open-source
   registry: npm
   install: npm i custom-permutation
+  metric: "Up to ~700 npm installs a week"
   tagline: Permutations & combinations with custom rules
   description: >-
     Small, dependency-free libraries for generating permutations and

@@ -70,7 +70,7 @@ hero:
 stats:
   - { value: "~9 yrs",  label: building production software & data systems }
   - { value: "$80K/yr", label: tooling spend saved with a single AI Slack agent }
-  - { value: "6+",      label: AI products & open-source packages shipped }
+  - { value: "20+",     label: AI products & open-source packages shipped }
   - { value: "100%",    label: of the code and IP is yours at handover }
 
 # Shown in the scrolling strip under the hero
