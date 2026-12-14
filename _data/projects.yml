@@ -126,7 +126,7 @@
     - { label: ferheng.io, url: "https://ferheng.io" }
 
 - name: Ferheng AI
-  logo: /assets/img/work/logos/ferheng.svg
+  logo: /assets/img/work/logos/ferheng-ai.svg
   kind: product
   category: app
   tagline: A Kurmanji Kurdish translator that learns from its readers
@@ -168,6 +168,7 @@
     - { label: sanatgalerileri.com, url: "https://www.sanatgalerileri.com" }
 
 - name: Pathly
+  logo: /assets/img/work/logos/pathly.svg
   kind: product
   category: app
   tagline: Learning paths written for what you want to understand
@@ -216,6 +217,7 @@
     - { label: GitHub, url: "https://github.com/yilmazhasan/fastdata" }
 
 - name: fastdata-bench
+  logo: /assets/img/work/logos/fastdata-bench.svg
   kind: open-source
   tagline: A reproducible text-to-SQL benchmark
   description: >-
@@ -260,6 +262,7 @@
     - { label: toolaugmented.ai, url: "https://toolaugmented.ai" }
 
 - name: makereal
+  logo: /assets/img/work/logos/makereal.svg
   kind: product
   category: dev-tool
   tagline: AI pictures from words and your own photos, from the terminal
@@ -272,6 +275,7 @@
     - { label: generatereal.com, url: "https://generatereal.com" }
 
 - name: MakeReel
+  logo: /assets/img/work/logos/makereel.svg
   kind: product
   category: dev-tool
   tagline: Turn pictures into short talking videos
