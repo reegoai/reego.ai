@@ -16,13 +16,17 @@
           <li><a href="{{ c.calendar }}" target="_blank" rel="noopener">{% include icon.html name="calendar" %}<span><strong>Book a call</strong>30-minute intro</span></a></li>
           {%- endif %}
         </ul>
-        {%- assign office = site.data.company.office %}
-        {%- if office.map_embed != "" %}
-        <figure class="contact__map">
-          <figcaption><strong>Office</strong> {{ office.label }}</figcaption>
-          <iframe title="Reego Software office location" src="{{ office.map_embed }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        {%- for office in site.data.company.offices %}
+        <figure class="contact__map{% if forloop.first %} contact__map--primary{% endif %}">
+          <figcaption>
+            <span><strong>{{ office.title }}</strong> {{ office.label }}</span>
+            {%- if office.address != "" %}<address>{{ office.address }}</address>{% endif %}
+          </figcaption>
+          {%- if office.map_embed != "" %}
+          <iframe title="Reego Software office in {{ office.label }}" src="{{ office.map_embed }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          {%- endif %}
         </figure>
-        {%- endif %}
+        {%- endfor %}
       </div>
 
       <form class="contact__form" {% if c.form_endpoint != "" %}action="{{ c.form_endpoint }}" method="POST"{% else %}data-mailto="{{ c.email }}"{% endif %}>

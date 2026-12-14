@@ -1,0 +1,20 @@
+Reego is an AI engineering studio. We build AI that actually ships: agents, automations, LLM apps, ML systems and MVPs, taken from idea to production by senior engineers.
+
+On this channel:
+• Building AI agents and tool calling, step by step
+• Context engineering and RAG that hold up in production
+• Evals, AI security and making LLM apps reliable
+• Data engineering and ML systems behind the AI
+• Demos of our products and open-source packages
+
+New videos cover practical, code-first AI engineering with no hype, aimed at developers and teams shipping real systems.
+
+Working on an AI project? We design, build and deploy it, and you own all the code and IP.
+
+🌐 https://reego.ai
+✉️ dev@reego.ai
+💻 GitHub: https://github.com/reegosoftware
+🔗 LinkedIn: https://www.linkedin.com/company/reego-software
+𝕏 https://x.com/ReegoSoftware
+
+Based in Istanbul, working remotely worldwide.
