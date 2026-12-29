@@ -341,31 +341,6 @@
     spend on third-party BI tooling.
   tags: [Data, Analytics, Web]
 
-- name: Mehrnoush Roudaki
-  logo: /assets/img/work/logos/roudaki.svg
-  kind: client
-  client: Mehrnoush Roudaki
-  tagline: Executive coaching site with online booking
-  description: >-
-    A coaching site in eight languages, right-to-left Persian included, with
-    one-hour online sessions paid by Stripe or bank transfer, automatic
-    meeting links and calendar invites, reminders, a blog and a full admin.
-  tags: [Web, Payments, i18n]
-  links:
-    - { label: roudaki.net, url: "https://roudaki.net" }
-
-- name: Love Money Success
-  logo: /assets/img/work/logos/lovemoneysuccess.svg
-  kind: client
-  client: Love Money Success
-  tagline: Executive program site with paid registration
-  description: >-
-    The website of a one-week online executive program: seminar series with
-    paid registration, updates by email and an admin back office.
-  tags: [Web, Payments]
-  links:
-    - { label: lovemoneysuccess.com, url: "https://lovemoneysuccess.com" }
-
 - name: cosmosurrealisme
   logo: /assets/img/work/logos/cosmosurrealisme.svg
   image: /assets/img/work/shots/cosmosurrealisme.png
