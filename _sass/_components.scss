@@ -83,6 +83,8 @@
     position: fixed; inset: var(--header-h) 0 auto 0;
     flex-direction: column; align-items: stretch; gap: 16px;
     padding: 16px var(--gutter) 24px;
+    max-height: calc(100vh - var(--header-h)); max-height: calc(100dvh - var(--header-h));
+    overflow-y: auto; overscroll-behavior: contain;
     background: var(--bg); border-bottom: 1px solid var(--border);
     transform: translateY(-8px); opacity: 0; visibility: hidden;
     transition: opacity .25s var(--ease), transform .25s var(--ease), visibility .25s;
@@ -90,12 +92,14 @@
   .nav-open .nav { opacity: 1; transform: none; visibility: visible; }
   .nav__list { flex-direction: column; }
   .nav__link { padding: 12px; font-size: 1.05rem; border-radius: var(--radius-sm); }
-  /* in the mobile menu the groups sit under Products, always open */
+  /* in the mobile menu the groups sit under Products, always open.
+     Visibility must be inherited: "visible" here would beat the closed menu's "hidden" and leave
+     invisible Products links floating over the page, catching taps meant for what is under them. */
   .nav__chevron { display: none; }
   .nav__menu, .nav__item--menu:hover .nav__menu, .nav__item--menu:focus-within .nav__menu {
-    position: static; min-width: 0; padding: 0 0 4px 12px; margin-left: 12px;
+    position: static; width: auto; min-width: 0; padding: 0 0 4px 12px; margin-left: 12px;
     background: none; border: 0; border-left: 1px solid var(--border); border-radius: 0; box-shadow: none;
-    opacity: 1; visibility: visible; transform: none;
+    opacity: 1; visibility: inherit; transform: none; transition: none;
     &::before { display: none; }
   }
 }
@@ -222,6 +226,17 @@
   &.is-active { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
 }
 .chip--quiet { font-size: .82rem; padding: 6px 12px; }
+/* phones: one swipeable row instead of a wall of tags */
+@media (max-width: 640px) {
+  .filters {
+    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+    margin-inline: calc(var(--gutter) * -1); padding: 4px var(--gutter); margin-bottom: 20px;
+    &::-webkit-scrollbar { display: none; }
+    > * { flex: none; }
+    .chip { min-height: 40px; }
+  }
+  .filters__rss { margin-left: 0; }
+}
 .empty { color: var(--text-3); padding: 40px 0; text-align: center; }
 [data-filter-item][hidden] { display: none; }
 

@@ -4,7 +4,7 @@
     {% include section-head.html eyebrow="Consulting" title=c.title intro=c.intro %}
     <div class="topics">
       {%- for t in c.topics %}
-      <article class="topic" data-reveal>
+      <article class="topic" id="topic-{{ t.title | slugify }}" data-reveal>
         <div class="topic__icon">{% include icon.html name=t.icon %}</div>
         <div>
           <h3 class="topic__title">{{ t.title }}</h3>

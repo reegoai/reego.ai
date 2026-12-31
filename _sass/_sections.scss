@@ -188,7 +188,7 @@
 @media (max-width: 520px) { .process { grid-template-columns: 1fr; } }
 
 /* ---------- Testimonials ---------- */
-.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
 .quote { margin: 0; padding: 32px; display: flex; flex-direction: column; gap: 24px;
   blockquote { margin: 0; font-size: 1.08rem; line-height: 1.6; color: var(--text); position: relative; padding-top: 28px; }
   blockquote::before { content: "“"; position: absolute; top: -18px; left: -4px; font: 700 4.2rem/1 var(--font-display); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
@@ -214,7 +214,7 @@
 @media (max-width: 860px) { .about { grid-template-columns: 1fr; } }
 
 /* ---------- Posts ---------- */
-.posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 16px; }
 .post-card:hover { transform: translateY(-3px); }
 .post-card__link { display: flex; flex-direction: column; gap: 12px; padding: 26px; height: 100%; }
 .post-card__meta { display: flex; align-items: center; gap: 8px; font: 500 .78rem/1 var(--font-mono); color: var(--text-3);
@@ -277,8 +277,23 @@
 }
 .site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); font-size: .85rem; color: var(--text-3); }
 @media (max-width: 860px) { .site-footer__grid { grid-template-columns: 1fr 1fr 1fr; } .site-footer__brand { grid-column: 1 / -1; } }
-@media (max-width: 640px) { .site-footer__grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 480px) { .site-footer__grid { grid-template-columns: 1fr; } }
+@media (max-width: 860px) {
+  /* full-width rows, tall enough to tap without hitting the neighbour */
+  .site-footer__links { gap: 0; line-height: 1.4;
+    a, .site-footer__linkbtn { display: block; width: 100%; padding: 10px 0; }
+  }
+  .site-footer__title { margin-bottom: 8px; }
+}
+@media (max-width: 640px) {
+  .site-footer { padding: 48px 0 24px; }
+  .site-footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
+  /* the longest list takes the full width, in two columns of its own */
+  .site-footer__col--wide { grid-column: 1 / -1;
+    .site-footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+  }
+  .site-footer .icon-btn { width: 44px; height: 44px; }
+  .site-footer__bottom { margin-top: 32px; }
+}
 
 /* ---------- Home: "also from us" product link ---------- */
 .work-also { margin-top: 12px; font-size: .98rem; color: var(--text-2);
@@ -349,6 +364,38 @@
 .cookie-notice__title { font: 600 .95rem/1.3 var(--font-display); color: var(--text); margin-bottom: 4px !important; }
 .cookie-notice__actions { display: flex; gap: 10px; flex-shrink: 0; }
 @media (max-width: 640px) {
-  .cookie-notice { flex-direction: column; align-items: stretch; }
+  .cookie-notice { flex-direction: column; align-items: stretch; gap: 14px; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom)); padding: 16px; font-size: .84rem; line-height: 1.5; }
+  /* long text scrolls inside the notice, so it never covers most of the screen */
+  .cookie-notice__text { max-height: 30vh; overflow-y: auto; overscroll-behavior: contain; }
   .cookie-notice__actions .btn { flex: 1; }
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 900px) {
+  /* Contact in one column: ways to reach us, then the form, then the office maps */
+  .contact { display: flex; flex-direction: column; gap: 0; }
+  .contact__copy { display: contents; }
+  .contact__copy > * { position: relative; }
+  .contact__form { margin-top: 32px; }
+  .contact__map { order: 1; }
+  .contact__map--primary { margin-top: 32px; }
+}
+@media (max-width: 640px) {
+  .section { padding: 60px 0; }
+  .section--tight { padding: 0 0 40px; }
+  .section--flush-top { padding-top: 8px; }
+  .section-intro, .page-hero__intro { font-size: 1.03rem; }
+
+  .hero__ctas .btn { flex: 1 1 auto; }
+  .terminal__body { min-height: 0; }
+  .stat { padding: 20px 16px; }
+
+  .service, .format, .quote, .plan { padding: 22px 20px; }
+  .project__body, .post-card__link, .partner { padding: 20px; }
+  .project__links a { padding: 6px 0; }
+  .plan .btn { align-self: stretch; }
+  .product-actions .btn { flex: 1 1 auto; }
+
+  .contact { padding: 28px 18px; }
+  .contact__map iframe, .contact__map--primary iframe { height: 160px; }
 }

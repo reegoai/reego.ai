@@ -16,7 +16,7 @@
         <h3 class="site-footer__title">Build</h3>
         <ul class="site-footer__links">
           {%- for s in site.data.services limit: 6 %}
-          <li><a href="{{ '/#services' | relative_url }}">{{ s.title }}</a></li>
+          <li><a href="{{ '/#service-' | relative_url }}{{ s.title | slugify }}">{{ s.title }}</a></li>
           {%- endfor %}
         </ul>
       </div>
@@ -24,11 +24,11 @@
         <h3 class="site-footer__title">Consulting</h3>
         <ul class="site-footer__links">
           {%- for t in site.data.consulting.topics limit: 6 %}
-          <li><a href="{{ '/#consulting' | relative_url }}">{{ t.title }}</a></li>
+          <li><a href="{{ '/#topic-' | relative_url }}{{ t.title | slugify }}">{{ t.title }}</a></li>
           {%- endfor %}
         </ul>
       </div>
-      <div>
+      <div class="site-footer__col--wide">
         <h3 class="site-footer__title">Products</h3>
         <ul class="site-footer__links">
           {%- assign products = site.data.projects | where_exp: "p", "p.category" -%}

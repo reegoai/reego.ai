@@ -50,3 +50,11 @@
   span { font: 500 .78rem/1 var(--font-mono); }
 }
 .post-nav__next { text-align: right; grid-column: 2; }
+@media (max-width: 640px) {
+  .post-cta { padding: 22px 20px; .btn { width: 100%; } }
+  .post-nav { grid-template-columns: 1fr; padding-bottom: 56px;
+    > span:empty { display: none; }
+  }
+  .post-nav__next { grid-column: 1; }
+  .prose pre { padding: 16px; }
+}

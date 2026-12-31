@@ -43,6 +43,10 @@
     });
     document.querySelectorAll("#site-nav a").forEach(function (a) { a.addEventListener("click", function () { setNav(false); }); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") setNav(false); });
+    // tapping the page outside the open menu closes it
+    document.addEventListener("click", function (e) {
+      if (document.body.classList.contains("nav-open") && !e.target.closest("[data-header]")) setNav(false);
+    });
 
     /* Mouse users: hovering the menu button opens the menu (same 900px breakpoint as the CSS).
        It stays open while the pointer is on the button or the menu, and closes shortly after it leaves both. */
@@ -146,7 +150,12 @@
       });
     });
     var initial = decodeURIComponent(location.hash.slice(1));
-    if (initial && group.querySelector('[data-filter="' + initial.replace(/"/g, "") + '"]')) apply(initial);
+    var initialChip = initial && group.querySelector('[data-filter="' + initial.replace(/"/g, "") + '"]');
+    if (initialChip) {
+      apply(initial);
+      // on phones the chips are one scrolling row: bring the active one into view
+      group.scrollLeft = initialChip.offsetLeft - group.offsetLeft - 16;
+    }
   });
 
   /* ---------- Consulting "Book …" buttons prefill the form ---------- */
