@@ -10,7 +10,13 @@
         <ul class="contact__channels">
           <li><a href="mailto:{{ c.email }}">{% include icon.html name="mail" %}<span><strong>Email</strong>{{ c.email }}</span></a></li>
           {%- if c.whatsapp != "" %}
-          <li><a href="https://wa.me/{{ c.whatsapp }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %}<span><strong>WhatsApp</strong>Fast back-and-forth</span></a></li>
+          <li><a href="https://wa.me/{{ c.whatsapp }}" target="_blank" rel="noopener">{% include icon.html name="whatsapp" %}<span><strong>WhatsApp</strong>{{ c.whatsapp_handle | default: "Fast back-and-forth" }}</span></a></li>
+          {%- endif %}
+          {%- if c.telegram != "" %}
+          <li><a href="https://t.me/{{ c.telegram }}" target="_blank" rel="noopener">{% include icon.html name="telegram" %}<span><strong>Telegram</strong>@{{ c.telegram }}</span></a></li>
+          {%- endif %}
+          {%- if c.phone != "" %}
+          <li><a href="tel:{{ c.phone | remove: " " }}">{% include icon.html name="phone" %}<span><strong>Phone</strong>{{ c.phone }}</span></a></li>
           {%- endif %}
           {%- if c.calendar != "" %}
           <li><a href="{{ c.calendar }}" target="_blank" rel="noopener">{% include icon.html name="calendar" %}<span><strong>Book a call</strong>30-minute intro</span></a></li>

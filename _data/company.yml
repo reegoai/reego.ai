@@ -20,7 +20,10 @@ offices:
 
 contact:
   email: dev@reego.ai
-  whatsapp: "905556907419"            # digits only, with country code
+  phone: "+372 527 3346"              # shown as written; also the number behind the WhatsApp links
+  whatsapp: "3725273346"              # digits only, with country code
+  whatsapp_handle: "@reegoai"
+  telegram: reegosoftware             # username without the @
   calendar: ""                        # e.g. https://cal.com/reego/intro → shows a "Book a call" button
   form_endpoint: ""                   # e.g. https://formspree.io/f/xxxxxx → shows a contact form
   response_time: We usually reply within one business day.
@@ -29,6 +32,8 @@ social:
   - { name: GitHub,   icon: github,   url: "https://github.com/reegosoftware" }
   - { name: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/company/reego-software" }
   - { name: X,        icon: x,        url: "https://x.com/ReegoSoftware" }
+  - { name: WhatsApp, icon: whatsapp, url: "https://wa.me/3725273346" }
+  - { name: Telegram, icon: telegram, url: "https://t.me/reegosoftware" }
 
 nav:
   - { label: Services,   url: "/#services" }
